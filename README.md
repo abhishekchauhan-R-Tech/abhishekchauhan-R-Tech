@@ -16,7 +16,8 @@
 ## 🛠️ Skills
 ### 🌐 Frontend
 - HTML5  
-- CSS3  
+- CSS3
+- JavaScript 
 
 ### 🔧 Tools
 - Git  
